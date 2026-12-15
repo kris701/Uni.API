@@ -8,7 +8,7 @@ using Uni.API.Models;
 
 namespace Uni.API.Filters
 {
-	internal class ValidateModelFilter : ActionFilterAttribute
+	public class ValidateModelFilter : ActionFilterAttribute
 	{
 		public override void OnActionExecuting(ActionExecutingContext context)
 		{

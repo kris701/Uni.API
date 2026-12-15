@@ -4,7 +4,7 @@ using Uni.API.Models;
 
 namespace Uni.API.Filters
 {
-	internal class BaseExceptionFilter : IExceptionFilter
+	public class BaseExceptionFilter : IExceptionFilter
 	{
 		public void OnException(ExceptionContext context)
 		{
